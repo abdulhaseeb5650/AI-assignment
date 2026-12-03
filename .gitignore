@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*token*
+*secret*
+credentials.json
+
+# Local data and caches
+.cache/
+huggingface/
+data/
+datasets/
+*.parquet
+
+# Model checkpoints and large archives
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.zip
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
