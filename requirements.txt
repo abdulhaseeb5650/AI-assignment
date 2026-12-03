@@ -1,0 +1,24 @@
+# Core scientific Python
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+
+# Notebook environment
+jupyter
+ipykernel
+nbformat
+
+# NLP / deep learning (C2)
+torch
+transformers
+datasets
+evaluate
+rouge-score
+sentencepiece
+accelerate
+
+# Utilities
+tqdm
